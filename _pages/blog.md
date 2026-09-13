@@ -4,7 +4,7 @@ permalink: /policy-blogs/
 title: Policy Blogs
 description: Policy articles, commentary, and research notes.
 nav: true
-nav_order: 6
+nav_order: 4
 ---
 
 <style>
@@ -211,14 +211,21 @@ nav_order: 6
   </div>
 </div>
 
-  <!-- Blog Entry 1: UPI Usage -->
+<!-- Section 2: Research Notes & Interactive Posts -->
+  <h3 style="font-weight: 800; margin-top: 3.5rem; margin-bottom: 2rem; border-bottom: 2px solid #111827; padding-bottom: 0.5rem; color: #000000 !important;">
+    Research Notes & Visualizations
+  </h3>
+
+<!-- Blog Entry 1: UPI Usage -->
   <div class="pb-entry">
     <div class="pb-visual">
-      <!-- Changed height to 420px, background to white, and object-fit to contain -->
       <div class="media-holder" style="width: 100%; height: 420px; border-radius: 8px; overflow: hidden; background: #ffffff; border: 1px solid #e5e7eb; display: flex; align-items: center; justify-content: center;">
-        <video autoplay loop muted playsinline style="max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; display: block;">
-          <source src="{{ '/assets/video/value_pc_animated.mp4' | relative_url }}" type="video/mp4">
-        </video>
+        <a href="{{ '/policy-blogs/1-blog/' | relative_url }}" style="display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; text-decoration: none;">
+          <img 
+            src="{{ '/assets/video/value_pc_animated.gif' | relative_url }}" 
+            alt="Evolution of UPI Usage in Districts" 
+            style="width: 100%; height: 100%; object-fit: contain; display: block; background: #ffffff;">
+        </a>
       </div>
     </div>
     <div class="pb-text">
@@ -237,31 +244,68 @@ nav_order: 6
     </div>
   </div>
 
-  <!-- Blog Entry 2: Interactive Frame Slider Placeholder -->
+  <!-- Blog Entry 2: Pre-UPI Exposure Slider -->
   <div class="pb-entry" style="border-bottom: none;">
     <div class="pb-visual">
-      <div class="media-holder" style="aspect-ratio: 16 / 10; display: flex; flex-direction: column; align-items: center; justify-content: center; background: #f3f4f6;">
-        <img id="demoFrame" src="{{ '/assets/img/publication_preview/uc-berkeley.png' | relative_url }}" style="width: 100%; height: 82%; object-fit: cover;" alt="Slider frame">
-        <div class="slider-control-row" style="padding: 0 0.75rem 0.5rem 0.75rem;">
-          <input type="range" min="1" max="3" value="1" step="1" oninput="document.getElementById('demoLabel').innerText = 'Frame ' + this.value + ' / 3'">
-          <span class="slider-label" id="demoLabel">Frame 1 / 3</span>
+      <div class="media-holder" style="width: 100%; height: 420px; border-radius: 8px; overflow: hidden; background: #ffffff; border: 1px solid #e5e7eb; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 0.5rem;">
+        
+        <a href="{{ '/policy-blogs/2-blog/' | relative_url }}" style="width: 100%; height: 86%; display: flex; align-items: center; justify-content: center; text-decoration: none;">
+          <img 
+            id="exposureFrame" 
+            src="{{ '/assets/img/00_map_act_inten_early_16.png' | relative_url }}" 
+            alt="District UPI Exposure Measure"
+            style="width: 100%; height: 100%; object-fit: contain; display: block;">
+        </a>
+
+        <!-- Slider Scrub Bar -->
+        <div class="slider-control-row" style="width: 90%; margin-top: 0.5rem; display: flex; align-items: center; gap: 0.75rem;">
+          <input 
+            type="range" 
+            min="1" 
+            max="3" 
+            value="1" 
+            step="1" 
+            style="flex: 1; cursor: pointer;"
+            oninput="switchExposureMap(this.value)">
+          <span class="slider-label" id="exposureLabel" style="font-size: 0.8rem; font-weight: 600; color: #1f2937;">1/3: Accounts</span>
         </div>
+
       </div>
     </div>
+
     <div class="pb-text">
       <div class="pb-title">
-        <a href="#">Deposit Pass-Through and Rate Inelasticity</a>
+        <a href="{{ '/policy-blogs/2-blog/' | relative_url }}">Measuring Pre-UPI District Exposure</a>
       </div>
       <div class="pb-meta">
-        August 2026 &nbsp;&middot;&nbsp; 4 min read
+        August 2026 &nbsp;&middot;&nbsp; 5 min read
       </div>
       <p class="pb-desc">
-        Scrub through yearly regression response surfaces documenting monetary policy transmission differentials across bank-groups.
+        Constructing district-level baseline exposure to digital payment shocks across Indian commercial banks using BSR micro-data (S. Alok, et. al., 2025).
       </p>
-      <a href="#" class="badge bg-primary text-white" style="font-size: 0.85rem; text-decoration: none; padding: 6px 12px; border-radius: 4px; display: inline-flex; align-items: center; gap: 0.35rem;">
+      <a href="{{ '/policy-blogs/2-blog/' | relative_url }}" class="badge bg-primary text-white" style="font-size: 0.85rem; text-decoration: none; padding: 6px 12px; border-radius: 4px; display: inline-flex; align-items: center; gap: 0.35rem;">
         Read Post <i class="fa-solid fa-arrow-right fa-xs"></i>
       </a>
     </div>
   </div>
+
+  <script>
+    function switchExposureMap(val) {
+      const img = document.getElementById('exposureFrame');
+      const label = document.getElementById('exposureLabel');
+      
+      const baseUrl = "{{ '/assets/img/' | relative_url }}";
+      if (val == 1) {
+        img.src = baseUrl + "00_map_act_inten_early_16.png";
+        label.innerText = "1/3: Accounts";
+      } else if (val == 2) {
+        img.src = baseUrl + "00_map_amt_inten_early_16.png";
+        label.innerText = "2/3: Amount";
+      } else if (val == 3) {
+        img.src = baseUrl + "00_map_branch_inten_early_16.png";
+        label.innerText = "3/3: Branches";
+      }
+    }
+  </script>
 
 </div>

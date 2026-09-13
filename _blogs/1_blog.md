@@ -23,10 +23,8 @@ nav: false
     display: flex;
     flex-direction: column;
     gap: 2rem;
-    position: sticky;
-    top: 5rem;
   }
-  .video-card {
+  .gif-card {
     width: 100%;
     background: #ffffff;
     border: 1px solid #e5e7eb;
@@ -34,7 +32,7 @@ nav: false
     padding: 0.5rem;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
   }
-  .video-card video {
+  .gif-card img {
     width: 100%;
     height: auto;
     display: block;
@@ -55,14 +53,12 @@ nav: false
     .blog-left, .blog-right {
       flex: 0 0 100%;
       max-width: 100%;
-      position: static;
     }
   }
 </style>
 
 <div class="blog-container">
 
-  <!-- 60% Left Text Write-up -->
   <div class="blog-left">
     <h3 style="font-weight: 700; color: #000000; margin-bottom: 0.75rem;">Introduction & Empirical Context</h3>
     <p style="line-height: 1.6; margin-bottom: 1.25rem;">
@@ -88,36 +84,19 @@ nav: false
     </p>
   </div>
 
-  <!-- 40% Right Stacked Videos -->
   <div class="blog-right">
     
-    <!-- Video 1 -->
-    <div class="video-card">
-      <video 
-        src="{{ '/assets/video/value_pc_animated.mp4' | relative_url }}#t=0.001" 
-        controls 
-        loop 
-        muted 
-        playsinline 
-        preload="auto">
-        <source src="{{ '/assets/video/value_pc_animated.mp4' | relative_url }}" type="video/mp4">
-        Your browser does not support HTML5 video.
-      </video>
+    <div class="gif-card">
+      <img 
+        src="{{ '/assets/video/value_pc_animated.gif' | relative_url }}" 
+        alt="Figure 1: UPI Value Per Capita">
       <div class="fig-label"><strong>Figure 1:</strong> UPI Value Per Capita</div>
     </div>
 
-    <!-- Video 2 -->
-    <div class="video-card">
-      <video 
-        src="{{ '/assets/video/volume_pc_animated.mp4' | relative_url }}#t=0.001" 
-        controls 
-        loop 
-        muted 
-        playsinline 
-        preload="auto">
-        <source src="{{ '/assets/video/volume_pc_animated.mp4' | relative_url }}" type="video/mp4">
-        Your browser does not support HTML5 video.
-      </video>
+    <div class="gif-card">
+      <img 
+        src="{{ '/assets/video/volume_pc_animated.gif' | relative_url }}" 
+        alt="Figure 2: UPI Volume Per Capita">
       <div class="fig-label"><strong>Figure 2:</strong> UPI Volume Per Capita</div>
     </div>
 

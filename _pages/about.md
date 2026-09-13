@@ -1,8 +1,8 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
-subtitle: <a href="https://www.cafral.org.in/" target="_blank">Research Associate</a> @ <a href="https://www.cafral.org.in/" target="_blank">CAFRAL</a>, Reserve Bank of India, Mumbai
+subtitle: <a href="https://www.cafral.org.in/cafral-team#Research" target="_blank">Research Associate</a> @ <a href="https://www.cafral.org.in/" target="_blank">CAFRAL</a>, Reserve Bank of India, Mumbai
 
 profile:
   align: left
@@ -27,9 +27,9 @@ social: false
 
 ### Biography
 
-I am a Research Associate at the Centre for Advanced Financial Research and Learning (CAFRAL), Reserve Bank of India. My research focuses on empirical banking, corporate finance, and industrial organization.
+I am a Research Associate at the Centre for Advanced Financial Research and Learning (CAFRAL), Reserve Bank of India. My current research focuses on empirical banking and corporate finance.
 
-I hold a M.Sc in Economics from Indian Institute of Technology Kanpur (IITK), and a B.Sc (Honours) in Economics from Scottish Church College, University of Calcutta.
+I hold a M.Sc in Economics from Indian Institute of Technology (IIT) Kanpur, and a B.Sc (Honours) in Economics from Scottish Church College, University of Calcutta.
 
 ---
 

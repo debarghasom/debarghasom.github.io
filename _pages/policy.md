@@ -4,7 +4,7 @@ title: Policy
 permalink: /policy/
 description: Policy articles, policy briefs, and institutional research.
 nav: false
-nav_order: 4
+nav_order: 6
 ---
 <style>
   /* Elongated full-width horizontal card */
