@@ -8,70 +8,53 @@ nav_order: 5
 ---
 
 <style>
-  .teaching-item {
-    margin-bottom: 2rem;
-    padding-bottom: 1.5rem;
-    border-bottom: 1px solid #374151;
+  /* Force all text on this page to be solid pitch black */
+  .teaching-page-container * {
+    color: #000000 !important;
   }
-  .teaching-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    flex-wrap: wrap;
-    margin-bottom: 0.25rem;
+  .teaching-page-container .term-date {
+    color: #374151 !important; /* legible charcoal */
+    font-weight: 600;
   }
-  .teaching-role {
-    font-size: 1.1rem;
-    font-weight: 700;
-  }
-  .teaching-term {
-    font-size: 0.95rem;
-    color: #9ca3af;
+  .teaching-page-container .dept-name {
+    color: #1d4ed8 !important; /* clear blue link/meta */
     font-weight: 500;
-  }
-  .teaching-meta {
-    font-size: 0.95rem;
-    color: #60a5fa;
     margin-bottom: 0.5rem;
   }
-  .teaching-desc {
-    margin-bottom: 0.25rem;
-    color: #d1d5db;
-    line-height: 1.5;
-  }
-  .teaching-instructor {
-    font-size: 0.9rem;
-    color: #9ca3af;
+  .teaching-page-container .instructor-note {
+    color: #4b5563 !important;
     font-style: italic;
   }
 </style>
 
-### Teaching Experience
+<div class="teaching-page-container">
 
-<div class="teaching-item">
-  <div class="teaching-header">
-    <span class="teaching-role">Tutor, ECO251 — Econometrics I</span>
-    <span class="teaching-term">Spring 2025</span>
-  </div>
-  <div class="teaching-meta">Indian Institute of Technology Kanpur (IIT Kanpur)</div>
-  <p class="teaching-desc">
-    Conducted tutorial lectures; prepared tutorial materials; graded assignments.
-  </p>
-  <div class="teaching-instructor">
-    Under Prof. Malabika Koley
-  </div>
-</div>
+  <h3 style="margin-top: 1rem; margin-bottom: 1.5rem; font-weight: bold;">Teaching Experience</h3>
 
-<div class="teaching-item" style="border-bottom: none;">
-  <div class="teaching-header">
-    <span class="teaching-role">Teaching Assistant, NOC25-MA58 — Probability and Stochastics for Finance</span>
-    <span class="teaching-term">Spring 2025</span>
+  <!-- Course 1 -->
+  <div style="margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid #e5e7eb;">
+    <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap;">
+      <span style="font-size: 1.1rem; font-weight: 700;">Tutor, ECO251 — Econometrics I</span>
+      <span class="term-date">Spring 2025</span>
+    </div>
+    <div class="dept-name">Indian Institute of Technology Kanpur (IIT Kanpur)</div>
+    <p style="margin-bottom: 0.35rem; line-height: 1.5;">
+      Conducted tutorial lectures; prepared tutorial materials; graded assignments.
+    </p>
+    <div class="instructor-note">Under Prof. Malabika Koley</div>
   </div>
-  <div class="teaching-meta">National Programme on Technology Enhanced Learning (NPTEL)</div>
-  <p class="teaching-desc">
-    Prepared weekly assignments; assisted students on the course forum; graded submissions.
-  </p>
-  <div class="teaching-instructor">
-    Under Prof. Joydeep Dutta
+
+  <!-- Course 2 -->
+  <div style="margin-bottom: 2rem;">
+    <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap;">
+      <span style="font-size: 1.1rem; font-weight: 700;">Teaching Assistant, NOC25-MA58 — Probability and Stochastics for Finance</span>
+      <span class="term-date">Spring 2025</span>
+    </div>
+    <div class="dept-name">National Programme on Technology Enhanced Learning (NPTEL)</div>
+    <p style="margin-bottom: 0.35rem; line-height: 1.5;">
+      Prepared weekly assignments; assisted students on the course forum; graded submissions.
+    </p>
+    <div class="instructor-note">Under Prof. Joydeep Dutta</div>
   </div>
+
 </div>

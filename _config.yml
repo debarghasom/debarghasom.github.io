@@ -96,7 +96,7 @@ al_folio:
 ### -----------------------------------------------------------------------------
 navbar_fixed: true
 footer_fixed: true
-search_enabled: true
+search_enabled: false
 socials_in_search: true
 posts_in_search: true
 bib_search: true
@@ -206,16 +206,19 @@ newsletter:
 # -----------------------------------------------------------------------------
 
 collections:
-  books:
+  blogs:
     output: true
+    permalink: /policy-blogs/:path/
+  books:
+    output: false
   news:
     defaults:
       layout: post
-    output: true
+    output: false
   projects:
-    output: true
+    output: false
   teachings:
-    output: true
+    output: false
 
 # -----------------------------------------------------------------------------
 # Jekyll settings
