@@ -1,0 +1,63 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Measuring Pre-UPI District Exposure | Debargha Som </title> <meta name="author" content="Debargha Som"> <meta name="description" content="Constructing district-level baseline exposure to digital payment shocks across Indian commercial banks using BSR micro-data."> <meta name="keywords" content="jekyll, jekyll-theme, academic-website, portfolio-website"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 930px;
+  }
+</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="/assets/img/icon_logo_DS.png?v=7426d664f733afdeebfbd87b9adad852"> <link rel="apple-touch-icon" href="/assets/img/icon_logo_DS.png?v=7426d664f733afdeebfbd87b9adad852"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://debarghasom.github.io/policy-blogs/2-blog/"> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> Debargha Som </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">About </a> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">CV </a> </li> <li class="nav-item "> <a class="nav-link" href="/projects/">Research </a> </li> <li class="nav-item active"> <a class="nav-link" href="/policy-blogs/">Policy Blogs <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/teaching/">Teaching </a> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">Measuring Pre-UPI District Exposure</h1> <p class="post-description">Constructing district-level baseline exposure to digital payment shocks across Indian commercial banks using BSR micro-data.</p> </header> <article> <style>
+  .blog-container {
+    display: flex;
+    gap: 2.5rem;
+    align-items: flex-start;
+    margin-top: 1.5rem;
+  }
+  .blog-left {
+    flex: 0 0 58%;
+    max-width: 58%;
+    color: #111827;
+  }
+  .blog-right {
+    flex: 0 0 38%;
+    max-width: 38%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+    position: sticky;
+    top: 5rem;
+  }
+  .map-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 0.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  }
+  .map-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+    background: #ffffff;
+  }
+  .fig-label {
+    font-size: 0.85rem;
+    color: #374151 !important;
+    margin-top: 0.4rem;
+    text-align: center;
+    font-weight: 500;
+  }
+  @media (max-width: 860px) {
+    .blog-container {
+      flex-direction: column-reverse;
+    }
+    .blog-left, .blog-right {
+      flex: 0 0 100%;
+      max-width: 100%;
+      position: static;
+    }
+  }
+</style> <div class="blog-container"> <div class="blog-left"> <div style="font-size: 0.9rem; color: #4b5563; margin-bottom: 1.25rem;"> <span><i class="fa-regular fa-calendar"></i> August 2026</span>  ·  <span><i class="fa-regular fa-clock"></i> 5 min read</span>  ·  <span><i class="fa-solid fa-tag fa-sm"></i> Payment Economics, Spatial Banking</span> </div> <h3 style="font-weight: 700; color: #000000; margin-bottom: 0.75rem;">Motivation &amp; Empirical Design</h3> <p style="line-height: 1.6; margin-bottom: 1rem;"> The nationwide rollout of the Unified Payments Interface (UPI) generated differential local shocks across Indian districts. Following the empirical strategy developed in <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5028744" target="_blank" style="color: #1d4ed8; text-decoration: underline;" rel="external nofollow noopener">S. Alok, P. Ghosh, N. Kulkarni, and M. Puri (2025)</a>, spatial exposure is identified by projecting early bank-level participation onto baseline district banking structures prior to rollout. </p> <h3 style="font-weight: 700; color: #000000; margin-top: 1.5rem; margin-bottom: 0.75rem;">Constructing Exposure via BSR Micro-Data</h3> <p style="line-height: 1.6; margin-bottom: 1rem;"> Using the Reserve Bank of India's Basic Statistical Returns (BSR), we track district-level deposit footprints across scheduled commercial banks in 2016. Exposure measures exploit the pre-period share of early-adopter banks operating within a district: </p> <ul style="line-height: 1.6; margin-bottom: 1.25rem; padding-left: 1.25rem;"> <li style="margin-bottom: 0.6rem;"> <strong>Account Intensity:</strong> The proportion of pre-existing savings and transaction accounts managed by early-adopter banks within district $d$. </li> <li style="margin-bottom: 0.6rem;"> <strong>Deposit Amount Intensity:</strong> The aggregate balance share held across early-adopter branches, capturing baseline capital exposure. </li> <li> <strong>Physical Branch Intensity:</strong> The spatial density of branch networks belonging to early-joining institutions. </li> </ul> <h3 style="font-weight: 700; color: #000000; margin-top: 1.5rem; margin-bottom: 0.75rem;">Cross-District Spatial Heterogeneity</h3> <p style="line-height: 1.6; margin-bottom: 1rem;"> The maps on the right demonstrate that early digital payments exposure was not uniform across geography. While metropolitan centers exhibited elevated deposit amount exposure, account and branch intensities captured broad regional corridors in western and southern districts. This orthogonal variation serves as a clean cross-sectional instrument for analyzing subsequent credit growth and local consumption transmission. </p> </div> <div class="blog-right"> <div class="map-card"> <img src="/assets/img/00_map_act_inten_early_16.png" alt="Account Intensity 2016"> <div class="fig-label"> <strong>Figure 1:</strong> Pre-UPI Account Intensity (2016)</div> </div> <div class="map-card"> <img src="/assets/img/00_map_amt_inten_early_16.png" alt="Amount Intensity 2016"> <div class="fig-label"> <strong>Figure 2:</strong> Pre-UPI Amount Intensity (2016)</div> </div> <div class="map-card"> <img src="/assets/img/00_map_branch_inten_early_16.png" alt="Branch Intensity 2016"> <div class="fig-label"> <strong>Figure 3:</strong> Pre-UPI Branch Intensity (2016)</div> </div> </div> </div> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Debargha Som. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. Photos from <a href="https://unsplash.com" target="_blank" rel="external nofollow noopener">Unsplash</a>. </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/al_math/js/mathjax-setup.js"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script> <script async src="https://badge.dimensions.ai/badge.js"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/al_img_tools/js/zoom.js"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> </body> </html>
