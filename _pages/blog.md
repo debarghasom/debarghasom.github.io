@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /policy-blogs/
-title: Policy Blogs
+title: Policy & Data
 description: Policy articles, commentary, and research notes.
 nav: true
 nav_order: 4
@@ -11,6 +11,11 @@ nav_order: 4
   /* Base high-contrast typography */
   .pb-container * {
     color: #111827;
+  }
+  .pb-container p a,
+  .pb-container p a em,
+  .pb-container p a i {
+    color: var(--global-theme-color) !important;
   }
   .pb-entry {
     display: flex;
@@ -118,7 +123,7 @@ nav_order: 4
 <div class="pb-container">
 
   <h3 style="font-weight: 800; margin-bottom: 2rem; border-bottom: 2px solid #111827; padding-bottom: 0.5rem;">
-    Policy Articles & Commentary
+    Published Articles
   </h3>
 
   <!-- Policy 1: Velocity of Money -->
@@ -220,27 +225,22 @@ nav_order: 4
   <div class="pb-entry">
     <div class="pb-visual">
       <div class="media-holder" style="width: 100%; height: 420px; border-radius: 8px; overflow: hidden; background: #ffffff; border: 1px solid #e5e7eb; display: flex; align-items: center; justify-content: center;">
-        <a href="{{ '/policy-blogs/1-blog/' | relative_url }}" style="display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; text-decoration: none;">
-          <img 
-            src="{{ '/assets/video/value_pc_animated.gif' | relative_url }}" 
-            alt="Evolution of UPI Usage in Districts" 
-            style="width: 100%; height: 100%; object-fit: contain; display: block; background: #ffffff;">
-        </a>
+        <img 
+          src="{{ '/assets/video/value_pc_animated.gif' | relative_url }}" 
+          alt="Evolution of UPI Usage in Districts" 
+          style="width: 100%; height: 100%; object-fit: contain; display: block; background: #ffffff;">
       </div>
     </div>
     <div class="pb-text">
       <div class="pb-title">
-        <a href="{{ '/policy-blogs/1-blog/' | relative_url }}">Evolution of UPI Usage in Districts</a>
+        Evolution of UPI Usage in Districts
       </div>
       <div class="pb-meta">
-        September 2026 &nbsp;&middot;&nbsp; 6 min read
+        September 2026
       </div>
       <p class="pb-desc">
-        Visualizing month-district-level Unified Payments Interface (UPI) transaction value and volume dynamics since inception across Indian districts.
+        A short snapshot visualizing month-district-level Unified Payments Interface (UPI) transaction value and volume dynamics across Indian districts from inception through March 2025. Using the district-level universe of UPI transactions (including P2P and P2M) normalized by WorldPop 2020 population estimates, this visualization stems from an ongoing study in which <a href="https://www.linkedin.com/in/vharun-b-39b442242/" target="_blank" rel="noopener noreferrer">Vharun</a> and I are assisting Prof. <a href="https://sites.google.com/view/shreyabeconomics/" target="_blank" rel="noopener noreferrer">Shreya Bhattacharya</a> and Prof. <a href="https://sites.google.com/view/meenakshishekhar" target="_blank" rel="noopener noreferrer">Meenakshi Shekhar</a>. Excited to share all our interesting findings soon.
       </p>
-      <a href="{{ '/policy-blogs/1-blog/' | relative_url }}" class="badge bg-primary text-white" style="font-size: 0.85rem; text-decoration: none; padding: 6px 12px; border-radius: 4px; display: inline-flex; align-items: center; gap: 0.35rem;">
-        Read Post <i class="fa-solid fa-arrow-right fa-xs"></i>
-      </a>
     </div>
   </div>
 
@@ -249,13 +249,13 @@ nav_order: 4
     <div class="pb-visual">
       <div class="media-holder" style="width: 100%; height: 420px; border-radius: 8px; overflow: hidden; background: #ffffff; border: 1px solid #e5e7eb; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 0.5rem;">
         
-        <a href="{{ '/policy-blogs/2-blog/' | relative_url }}" style="width: 100%; height: 86%; display: flex; align-items: center; justify-content: center; text-decoration: none;">
+        <div style="width: 100%; height: 86%; display: flex; align-items: center; justify-content: center;">
           <img 
             id="exposureFrame" 
             src="{{ '/assets/img/00_map_act_inten_early_16.png' | relative_url }}" 
             alt="District UPI Exposure Measure"
             style="width: 100%; height: 100%; object-fit: contain; display: block;">
-        </a>
+        </div>
 
         <!-- Slider Scrub Bar -->
         <div class="slider-control-row" style="width: 90%; margin-top: 0.5rem; display: flex; align-items: center; gap: 0.75rem;">
@@ -275,17 +275,14 @@ nav_order: 4
 
     <div class="pb-text">
       <div class="pb-title">
-        <a href="{{ '/policy-blogs/2-blog/' | relative_url }}">Measuring Pre-UPI District Exposure</a>
+        Measuring Pre-UPI District Exposure
       </div>
       <div class="pb-meta">
-        August 2026 &nbsp;&middot;&nbsp; 5 min read
+        August 2026
       </div>
       <p class="pb-desc">
-        Constructing district-level baseline exposure to digital payment shocks across Indian commercial banks using BSR micro-data (S. Alok, et. al., 2025).
+        This map shows how intensely exposed each district was when UPI initially launched. I constructed this district-level exposure measure using RBI data, following the methodology in <a href="https://www.nber.org/papers/w33259" target="_blank" rel="noopener noreferrer"><em>Breaking Barriers to Financial Access: Cross-Platform Digital Payments and Credit Markets</em> (2025)</a>. Give it a read if you want to understand the exact math and economics behind this gradient map of India. While the paper computes the first measure (accounts or purple map) at the pincode level (which is an awesome level of granulatiry for a country like India), I cannot show it here. But, I got to work with it as an RA for <a href="https://www.nirupamakulkarni.com/" target="_blank" rel="noopener noreferrer">Prof. Nirupama Kulkarni</a>  big thanks to her for the opportunity! Besides the purple account-exposure map, I also plotted the same measure using deposit amounts and the number of branches in a district. Pull the slider to explore. The branches idea partly stemmed from <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4373602" target="_blank" rel="noopener noreferrer">Dubey and Purnanandam (2023)</a>, though their empirical setup differs. If you've read this far and are curious about UPI, these two papers are one of the best starting points. [Update: Check my "Evolution of UPI Usage" notes above... something interesting is cooking.]
       </p>
-      <a href="{{ '/policy-blogs/2-blog/' | relative_url }}" class="badge bg-primary text-white" style="font-size: 0.85rem; text-decoration: none; padding: 6px 12px; border-radius: 4px; display: inline-flex; align-items: center; gap: 0.35rem;">
-        Read Post <i class="fa-solid fa-arrow-right fa-xs"></i>
-      </a>
     </div>
   </div>
 

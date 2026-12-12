@@ -57,6 +57,12 @@ nav: false
   }
 </style>
 
+<div style="margin-bottom: 1.25rem;">
+  <a href="{{ '/policy-blogs/' | relative_url }}" style="display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.9rem; font-weight: 500; color: #374151; text-decoration: none; padding: 6px 12px; border: 1px solid #d1d5db; border-radius: 6px; background: #f9fafb; transition: all 0.15s ease;">
+    <i class="fa-solid fa-arrow-left fa-xs"></i> Back to Policy
+  </a>
+</div>
+
 <div class="blog-container">
 
   <div class="blog-left">

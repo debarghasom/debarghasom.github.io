@@ -27,7 +27,7 @@ social: false
 
 ### Biography
 
-I am a Research Associate at the Centre for Advanced Financial Research and Learning (CAFRAL), Reserve Bank of India. My current research focuses on empirical banking and corporate finance.
+I am a Research Associate at the Centre for Advanced Financial Research and Learning (CAFRAL), Reserve Bank of India. My current research focuses on empirical banking and industrial organization.
 
 I hold a M.Sc in Economics from Indian Institute of Technology (IIT) Kanpur, and a B.Sc (Honours) in Economics from Scottish Church College, University of Calcutta.
 

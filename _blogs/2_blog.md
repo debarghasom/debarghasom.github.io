@@ -60,6 +60,12 @@ nav: false
   }
 </style>
 
+<div style="margin-bottom: 1.25rem;">
+  <a href="{{ '/policy-blogs/' | relative_url }}" style="display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.9rem; font-weight: 500; color: #374151; text-decoration: none; padding: 6px 12px; border: 1px solid #d1d5db; border-radius: 6px; background: #f9fafb; transition: all 0.15s ease;">
+    <i class="fa-solid fa-arrow-left fa-xs"></i> Back to Policy
+  </a>
+</div>
+
 <div class="blog-container">
 
   <!-- Left Column: 60% Write-up -->
@@ -72,9 +78,9 @@ nav: false
       <span><i class="fa-solid fa-tag fa-sm"></i> Payment Economics, Spatial Banking</span>
     </div>
 
-    <h3 style="font-weight: 700; color: #000000; margin-bottom: 0.75rem;">Motivation & Empirical Design</h3>
+    <h3 style="font-weight: 700; color: #000000; margin-bottom: 0.75rem;">Introduction</h3>
     <p style="line-height: 1.6; margin-bottom: 1rem;">
-      The nationwide rollout of the Unified Payments Interface (UPI) generated differential local shocks across Indian districts. Following the empirical strategy developed in <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5028744" target="_blank" style="color: #1d4ed8; text-decoration: underline;">S. Alok, P. Ghosh, N. Kulkarni, and M. Puri (2025)</a>, spatial exposure is identified by projecting early bank-level participation onto baseline district banking structures prior to rollout.
+      In August 25, 2016, major Indian banks rolled out the Unified Payments Interface (UPI) for its customers. However, not all banks adopted the UPI infrasturcture at the same time. This generated differential local shocks across Indian districts. Following the empirical strategy developed in <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5028744" target="_blank" style="color: #1d4ed8; text-decoration: underline;">S. Alok, P. Ghosh, N. Kulkarni, and M. Puri (2025)</a>, spatial exposure is identified by projecting early bank-level participation onto baseline district banking structures prior to rollout.
     </p>
 
     <h3 style="font-weight: 700; color: #000000; margin-top: 1.5rem; margin-bottom: 0.75rem;">Constructing Exposure via BSR Micro-Data</h3>
@@ -102,21 +108,23 @@ nav: false
 
   <!-- Right Column: 40% Visuals -->
   <div class="blog-right">
+
+    <div class="map-card">
+      <img src="{{ '/assets/img/00_map_branch_inten_early_16.png' | relative_url }}" alt="Branch Intensity 2016">
+      <div class="fig-label"><strong>Figure 1:</strong> Pre-UPI Branch Intensity (2016)</div>
+    </div>
     
     <div class="map-card">
       <img src="{{ '/assets/img/00_map_act_inten_early_16.png' | relative_url }}" alt="Account Intensity 2016">
-      <div class="fig-label"><strong>Figure 1:</strong> Pre-UPI Account Intensity (2016)</div>
+      <div class="fig-label"><strong>Figure 2:</strong> Pre-UPI Account Intensity (2016)</div>
     </div>
 
     <div class="map-card">
       <img src="{{ '/assets/img/00_map_amt_inten_early_16.png' | relative_url }}" alt="Amount Intensity 2016">
-      <div class="fig-label"><strong>Figure 2:</strong> Pre-UPI Amount Intensity (2016)</div>
+      <div class="fig-label"><strong>Figure 3:</strong> Pre-UPI Amount Intensity (2016)</div>
     </div>
 
-    <div class="map-card">
-      <img src="{{ '/assets/img/00_map_branch_inten_early_16.png' | relative_url }}" alt="Branch Intensity 2016">
-      <div class="fig-label"><strong>Figure 3:</strong> Pre-UPI Branch Intensity (2016)</div>
-    </div>
+    
 
   </div>
 
