@@ -204,7 +204,7 @@ nav_order: 4
       <a href="https://hdl.handle.net/10568/163394" target="_blank">Green bonds to facilitate circular bioeconomy in urban centers</a>
     </div>
     <div class="pb-meta">
-      Taron, A.; <strong>Som, D.</strong>; <em>et al.</em> (2024)<br>
+      Taron, A.; <strong>Som, D.</strong>; Bodach, S.; Gebrezgabher, S. A.; Drechsel, P. (2024)<br>
       <strong>International Water Management Institute (IWMI)</strong>, Colombo.
     </div>
     <p class="pb-desc">
@@ -218,7 +218,7 @@ nav_order: 4
 
 <!-- Section 2: Research Notes & Interactive Posts -->
   <h3 style="font-weight: 800; margin-top: 3.5rem; margin-bottom: 2rem; border-bottom: 2px solid #111827; padding-bottom: 0.5rem; color: #000000 !important;">
-    Research Notes & Visualizations
+    Research Notes & Data Visualizations
   </h3>
 
 <!-- Blog Entry 1: UPI Usage -->
@@ -236,10 +236,10 @@ nav_order: 4
         Evolution of UPI Usage in Districts
       </div>
       <div class="pb-meta">
-        September 2026
+        November 2026
       </div>
       <p class="pb-desc">
-        A short snapshot visualizing month-district-level Unified Payments Interface (UPI) transaction value and volume dynamics across Indian districts from inception through March 2025. Using the district-level universe of UPI transactions (including P2P and P2M) normalized by WorldPop 2020 population estimates, this visualization stems from an ongoing study in which <a href="https://www.linkedin.com/in/vharun-b-39b442242/" target="_blank" rel="noopener noreferrer">Vharun</a> and I are assisting Prof. <a href="https://sites.google.com/view/shreyabeconomics/" target="_blank" rel="noopener noreferrer">Shreya Bhattacharya</a> and Prof. <a href="https://sites.google.com/view/meenakshishekhar" target="_blank" rel="noopener noreferrer">Meenakshi Shekhar</a>. Excited to share all our interesting findings soon.
+        A short snapshot visualizing month-district-level Unified Payments Interface (UPI) transaction value and volume dynamics across Indian districts from inception through March 2025. Using the district-level universe of UPI transactions (including P2P and P2M) normalized by WorldPop 2020 population estimates, this visualization stems from an ongoing study in which <a href="https://www.linkedin.com/in/vharun-b-39b442242/" target="_blank" rel="noopener noreferrer">Vharun</a> and I are assisting Prof. <a href="https://sites.google.com/view/shreyabeconomics/" target="_blank" rel="noopener noreferrer">Shreya Bhattacharya</a> and Prof. <a href="https://sites.google.com/view/meenakshishekhar" target="_blank" rel="noopener noreferrer">Meenakshi Shekhar</a>. Completely white cells may also mean there is no record, or I couldn't credibly plot them. Excited to share all our interesting findings soon!
       </p>
     </div>
   </div>
@@ -278,10 +278,10 @@ nav_order: 4
         Measuring Pre-UPI District Exposure
       </div>
       <div class="pb-meta">
-        August 2026
+        October 2026
       </div>
       <p class="pb-desc">
-        This map shows how intensely exposed each district was when UPI initially launched. I constructed this district-level exposure measure using RBI data, following the methodology in <a href="https://www.nber.org/papers/w33259" target="_blank" rel="noopener noreferrer"><em>Breaking Barriers to Financial Access: Cross-Platform Digital Payments and Credit Markets</em> (2025)</a>. Give it a read if you want to understand the exact math and economics behind this gradient map of India. While the paper computes the first measure (accounts or purple map) at the pincode level (which is an awesome level of granulatiry for a country like India), I cannot show it here. But, I got to work with it as an RA for <a href="https://www.nirupamakulkarni.com/" target="_blank" rel="noopener noreferrer">Prof. Nirupama Kulkarni</a>  big thanks to her for the opportunity! Besides the purple account-exposure map, I also plotted the same measure using deposit amounts and the number of branches in a district. Pull the slider to explore. The branches idea partly stemmed from <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4373602" target="_blank" rel="noopener noreferrer">Dubey and Purnanandam (2023)</a>, though their empirical setup differs. If you've read this far and are curious about UPI, these two papers are one of the best starting points. [Update: Check my "Evolution of UPI Usage" notes above... something interesting is cooking.]
+        This map shows how intensely exposed each district was when UPI initially launched. I constructed this plot using a district-level exposure measure, following <a href="https://www.nber.org/papers/w33259" target="_blank" rel="noopener noreferrer"><em>Breaking Barriers to Financial Access: Cross-Platform Digital Payments and Credit Markets</em> (2025)</a>. Give it a read if you want to understand the exact math and economics behind this gradient map of India, and how credit access in India deepens. The paper computes the first measure (accounts or purple map) at the pincode level (an awesome level of granularity for a country like India) which cannot be shown here. Besides the purple account-exposure map, I also tried plotting the same measure using deposit amounts and the number of branches in a district. Pull the slider to explore. Note that the gradient is relative, and "high" may or may not mean fully exposed. The branches idea partly stemmed from <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4373602" target="_blank" rel="noopener noreferrer"><em>Can Cashless Payments Spur Economic Growth?</em> (2023)</a>, though their empirical setup differs. If you've read this far and are curious about UPI, these two papers are some of the best starting points. [Update: Check my "Evolution of UPI Usage" notes above... I'll be updating some interesting stuff.]
       </p>
     </div>
   </div>
